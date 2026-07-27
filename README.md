@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hello, I'm Disha Sinha
 
-<!--
-**dishasinha2/dishasinha2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+                   .--.
+                  |o_o |
+                  |:_/ |
+                 //   \\
+                (|     |)
+               /'\_   _/`\
+               \___)=(___/
 
-Here are some ideas to get you started:
+==============================================================
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+USER............. Disha Sinha
+ROLE............. AI/ML Student
+
+OS............... Windows 11
+KERNEL........... MirAI AI Builder
+UNIVERSITY....... Bennett University
+
+LANGUAGES........ Python • C++ • JavaScript
+
+FRAMEWORKS....... Streamlit • FastAPI • React
+
+DATABASES........ PostgreSQL • Firebase • SQLite
+
+AI STACK......... Gemini API • OpenCV • YOLO
+
+CURRENT STATUS...
+
+✔ Learning AI
+✔ Building Projects
+✔ Solving DSA
+
+CONTACT..........
+
+GitHub........... github.com/dishasinha2
+
+LinkedIn......... linkedin.com/in/disha-sinha-75a598316
+
+==============================================================
+```
