@@ -69,9 +69,9 @@ I enjoy building AI applications, exploring Machine Learning, Computer Vision an
 
 ![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dishasinha2&layout=compact&theme=tokyonight)
 
-## 🔥 GitHub Streak
+## 🏆 GitHub Trophies
 
-![GitHub Streak](https://streak-stats.demolab.com?user=dishasinha2&theme=tokyonight)
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=dishasinha2&theme=onedark&no-frame=true&margin-w=15)
 
 ## 👀 Profile Views
 
