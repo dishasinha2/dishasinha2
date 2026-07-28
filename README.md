@@ -58,3 +58,21 @@ LinkedIn........... linkedin.com/in/disha-sinha-75a598316
 I'm a Computer Science Engineering student specializing in AI/ML at Bennett University.
 
 I enjoy building AI applications, exploring Machine Learning, Computer Vision and Full Stack Development.
+
+---
+
+## 📊 GitHub Stats
+
+![Disha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dishasinha2&show_icons=true&theme=tokyonight&hide_border=true)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dishasinha2&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=dishasinha2&theme=tokyonight&hide_border=true)
+
+## 👀 Profile Views
+
+![](https://komarev.com/ghpvc/?username=dishasinha2&color=blueviolet)
