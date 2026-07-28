@@ -77,6 +77,7 @@ I enjoy building AI applications, exploring Machine Learning, Computer Vision an
 
 ![](https://komarev.com/ghpvc/?username=dishasinha2&color=blueviolet)
 
+
 ## 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=dishasinha2&theme=onedark)
+![Trophies](https://github-profile-trophy.vercel.app/?username=dishasinha2&theme=tokyonight&no-frame=true&margin-w=10)
