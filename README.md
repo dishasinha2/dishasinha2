@@ -63,16 +63,20 @@ I enjoy building AI applications, exploring Machine Learning, Computer Vision an
 
 ## 📊 GitHub Stats
 
-![Disha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dishasinha2&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=dishasinha2&show_icons=true&theme=tokyonight)
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dishasinha2&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dishasinha2&layout=compact&theme=tokyonight)
 
 ## 🔥 GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=dishasinha2&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=dishasinha2&theme=tokyonight)
 
 ## 👀 Profile Views
 
 ![](https://komarev.com/ghpvc/?username=dishasinha2&color=blueviolet)
+
+## 🏆 GitHub Trophies
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=dishasinha2&theme=onedark)
