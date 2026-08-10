@@ -69,15 +69,8 @@ I enjoy building AI applications, exploring Machine Learning, Computer Vision an
 
 ![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dishasinha2&layout=compact&theme=tokyonight)
 
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=dishasinha2&theme=onedark&no-frame=true&margin-w=15)
 
 ## 👀 Profile Views
 
 ![](https://komarev.com/ghpvc/?username=dishasinha2&color=blueviolet)
 
-
-## 🏆 GitHub Trophies
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=dishasinha2&theme=tokyonight&no-frame=true&margin-w=10)
