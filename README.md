@@ -15,6 +15,10 @@ Full-stack development · Applied AI · Student tools</p>
 
 I build web apps that turn scattered tasks or data into something people can use day to day. I’m a CSE undergraduate, a former AI summer intern at Mirai School of Technology, and part of Bennett’s student career-prep work through Dean Career Cloud.
 
+## Terminal shortcuts
+
+[ `$ projects --featured` ](#project-collection) · [ `$ inspect --code` ](./CODE-TOUR.md) · [ `$ ls --all` ](./REPOS.md) · [ `$ git log` ](#github-dashboard)
+
 ## Project collection
 
 <a href="https://github.com/dishasinha2/studyorbit"><img alt="StudyOrbit collector card: student productivity workspace" src="./assets/studyorbit-card.svg" width="48%"></a>
@@ -22,6 +26,8 @@ I build web apps that turn scattered tasks or data into something people can use
 
 - **[StudyOrbit](https://github.com/dishasinha2/studyorbit):** A workspace for study materials, deadlines, and focus sessions, built with Next.js, Firebase Auth, Prisma, and PostgreSQL.
 - **[FitAI](https://github.com/dishasinha2/fitai):** A gym and home workout tracker with progress charts and hybrid exercise recommendations, built with React, Express, SQLite, and optional scikit-learn model scoring.
+
+**Read the code:** [StudyOrbit: how study data is organized](./CODE-TOUR.md#studyorbit) · [FitAI: how exercise suggestions are ranked](./CODE-TOUR.md#fitai)
 
 ## Tech I use
 
@@ -31,7 +37,10 @@ I build web apps that turn scattered tasks or data into something people can use
 
 **StudyOrbit v2** is about making “What should I study next?” easy to answer. The plan is to put course materials, saved videos and AI links, and study progress in one daily workflow. The repo above is the current app; v2 is the roadmap.
 
-## Explore the rest of my work
+## More repositories
+
+<details>
+<summary>View the other 14 repositories by category</summary>
 
 **Productivity and planning**: [DeadlineGenie Web](https://github.com/dishasinha2/deadlinegenie-AI-web) · [DeadlineGenie Android](https://github.com/dishasinha2/deadlinegenie-ai) · [LifeOS](https://github.com/dishasinha2/lifeos)
 
@@ -41,7 +50,9 @@ I build web apps that turn scattered tasks or data into something people can use
 
 **Learning, forks and profile**: [Mirai Internship](https://github.com/dishasinha2/mirai_internship) · [BrainTumorAI](https://github.com/dishasinha2/BrainTumorAI) · [Portfolio Source](https://github.com/dishasinha2/my-porfolio) · [GitHub Profile](https://github.com/dishasinha2/dishasinha2)
 
-[All 16 repos with project notes](./REPOS.md)
+</details>
+
+[Open the complete repository index with project notes](./REPOS.md)
 
 ## AI shortcuts
 

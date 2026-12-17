@@ -13,5 +13,7 @@ I build full-stack student and wellness tools. My strongest examples combine a c
 
 **Technical focus:** React and Next.js interfaces, REST APIs, relational data, and applied Python/ML.
 
+Want to inspect the implementation? [Open the two-project code tour](./CODE-TOUR.md).
+
 [LinkedIn](https://www.linkedin.com/in/disha-sinha-75a598316/) · [Repository index](./REPOS.md) · [Back to my profile](https://github.com/dishasinha2)
 
