@@ -1,76 +1,24 @@
-# 👋 Hello, I'm Disha Sinha
+[![Disha Sinha — Applied AI, backend, and full-stack development](./profile-banner.svg)](https://github.com/dishasinha2?tab=repositories)
 
-```text
-                 .--.
-                |o_o |
-                |:_/ |
-               //   \\
-              (|     |)
-             /'\_   _/`\
-             \___)=(___/
+# Hi, I’m Disha Sinha
 
-========================================================
+I’m a Computer Science Engineering student at Bennett University (Class of 2028). I build full-stack apps and like working where a useful interface meets a well-structured backend or an ML model.
 
-USER............... Disha Sinha
-ROLE............... AI/ML Student
+[LinkedIn](https://www.linkedin.com/in/disha-sinha-75a598316/) · [All repositories](https://github.com/dishasinha2?tab=repositories)
 
-OS................. Windows 11
-KERNEL............. MirAI AI Builder
+## Featured projects
 
-UNIVERSITY......... Bennett University
+| Project | What I built | Stack |
+| :--- | :--- | :--- |
+| [**StudyOrbit**](https://github.com/dishasinha2/studyorbit) | A student workspace for organizing notes, files, and study tasks, with a Pomodoro timer and streak tracking. | Next.js · React · Prisma · SQLite |
+| [**FitAI**](https://github.com/dishasinha2/fitai) | A fitness and wellness app with personalized recommendations, an XGBoost pipeline, and a FastAPI backend. | Python · FastAPI · XGBoost · Docker |
 
-LANGUAGES.......... Python
-                    C++
-                    JavaScript
+## Tools I work with
 
-FRAMEWORKS......... Streamlit
-                    FastAPI
-                    React
-                    Next.js
+- **Applied AI and data:** Python, XGBoost, Jupyter
+- **Backend and databases:** FastAPI, REST APIs, Prisma, SQL, PostgreSQL, SQLite
+- **Frontend and tooling:** TypeScript, JavaScript, React, Next.js, Git, Docker
 
-DATABASES.......... PostgreSQL
-                    Firebase
-                    SQLite
+## What I’m designing next
 
-AI STACK........... Gemini API
-                    OpenCV
-                    YOLO
-
-CURRENT STATUS.....
-
-✔ Building AI Applications
-
-✔ Learning System Design
-
-✔ Solving DSA
-
-CONTACT............
-
-GitHub............. github.com/dishasinha2
-
-LinkedIn........... linkedin.com/in/disha-sinha-75a598316
-
-========================================================
-```
-
-## 🚀 About Me
-
-I'm a Computer Science Engineering student specializing in AI/ML at Bennett University.
-
-I enjoy building AI applications, exploring Machine Learning, Computer Vision and Full Stack Development.
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=dishasinha2&show_icons=true&theme=tokyonight)
-
-## 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dishasinha2&layout=compact&theme=tokyonight)
-
-
-## 👀 Profile Views
-
-![](https://komarev.com/ghpvc/?username=dishasinha2&color=blueviolet)
-
+I’m planning **StudyOrbit v2** around a simple question: *What should I study next?* The goal is one workspace where students can save course materials, YouTube and AI links, then track what they’ve actually finished. The link above is to the original project.
